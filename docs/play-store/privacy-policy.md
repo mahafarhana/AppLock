@@ -2,7 +2,7 @@
 
 **App:** AppLock (com.applock.securevault)
 **Last updated:** 25 December 2026
-**Contact:** YOUR_CONTACT_EMAIL
+**Contact:** xmahafarhana44z@gmail.com
 
 AppLock does not collect, send, sell or share any personal data. It has no internet access, no ads and no tracking.
 
